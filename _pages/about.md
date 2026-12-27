@@ -74,53 +74,53 @@ latest_posts:
 
 ### Experience
 
-<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
-  <div class="text-muted">Feb 2026 – Present</div>
-  <div><b>Graduate Student Researcher (M.S. Thesis)</b> · CV Lab, Stony Brook University<br><small>Evidence attribution for frozen V-JEPA 2.1</small></div>
+<div style="display: flex; flex-wrap: wrap; column-gap: 1rem; margin-bottom: 0.7rem">
+  <div class="text-muted" style="flex: 0 0 11rem">Feb 2026 – Present</div>
+  <div style="flex: 1 1 18rem"><b>Graduate Student Researcher (M.S. Thesis)</b> · CV Lab, Stony Brook University<br><small>Evidence attribution for frozen V-JEPA 2.1</small></div>
 </div>
-<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
-  <div class="text-muted">May 2026 – Aug 2026</div>
-  <div><b>Research Project Assistant</b> · Stony Brook Medicine (Neurosurgery)<br><small>ICU agitation predictor auditing · 0.94 AUROC</small></div>
+<div style="display: flex; flex-wrap: wrap; column-gap: 1rem; margin-bottom: 0.7rem">
+  <div class="text-muted" style="flex: 0 0 11rem">May 2026 – Aug 2026</div>
+  <div style="flex: 1 1 18rem"><b>Research Project Assistant</b> · Stony Brook Medicine (Neurosurgery)<br><small>ICU agitation predictor auditing · 0.94 AUROC</small></div>
 </div>
-<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
-  <div class="text-muted">Sep 2026 – Present</div>
-  <div><b>Teaching Assistant</b>, IAE 101 · <b>STEM Robotics Instructor</b> · Stony Brook University<br><small>Intro to Digital Intelligence; pre-college robotics</small></div>
+<div style="display: flex; flex-wrap: wrap; column-gap: 1rem; margin-bottom: 0.7rem">
+  <div class="text-muted" style="flex: 0 0 11rem">Sep 2026 – Present</div>
+  <div style="flex: 1 1 18rem"><b>Teaching Assistant</b>, IAE 101 · <b>STEM Robotics Instructor</b> · Stony Brook University<br><small>Intro to Digital Intelligence; pre-college robotics</small></div>
 </div>
-<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
-  <div class="text-muted">Aug 2024 – Sep 2024</div>
-  <div><b>Software Engineering Intern</b> · Mand.ro, Incheon<br><small>EMG visualization latency &lt; 1 s (Matplotlib → OpenCV)</small></div>
+<div style="display: flex; flex-wrap: wrap; column-gap: 1rem; margin-bottom: 0.7rem">
+  <div class="text-muted" style="flex: 0 0 11rem">Aug 2024 – Sep 2024</div>
+  <div style="flex: 1 1 18rem"><b>Software Engineering Intern</b> · Mand.ro, Incheon<br><small>EMG visualization latency &lt; 1 s (Matplotlib → OpenCV)</small></div>
 </div>
-<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
-  <div class="text-muted">Feb 2024 – Aug 2024</div>
-  <div><b>Backend Developer</b> · Snowrose Reorganization TF, Seoul<br><small>−30% query latency on Spring Boot APIs, 1,700+ requests/day</small></div>
+<div style="display: flex; flex-wrap: wrap; column-gap: 1rem; margin-bottom: 0.7rem">
+  <div class="text-muted" style="flex: 0 0 11rem">Feb 2024 – Aug 2024</div>
+  <div style="flex: 1 1 18rem"><b>Backend Developer</b> · Snowrose Reorganization TF, Seoul<br><small>−30% query latency on Spring Boot APIs, 1,700+ requests/day</small></div>
 </div>
 
 ### Education
 
-<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
-  <div class="text-muted">2025 – May 2027</div>
-  <div><b>M.S. in Data Science</b> · Stony Brook University<br><small>CV Lab (Prof. Zhaozheng Yin) · GPA 3.56 / 4.0</small></div>
+<div style="display: flex; flex-wrap: wrap; column-gap: 1rem; margin-bottom: 0.7rem">
+  <div class="text-muted" style="flex: 0 0 11rem">2025 – May 2027</div>
+  <div style="flex: 1 1 18rem"><b>M.S. in Data Science</b> · Stony Brook University<br><small>CV Lab (Prof. Zhaozheng Yin) · GPA 3.56 / 4.0</small></div>
 </div>
-<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
-  <div class="text-muted">Mar 2020 – Aug 2024</div>
-  <div><b>B.S. in IT Engineering</b> · Sookmyung Women's University, Seoul</div>
+<div style="display: flex; flex-wrap: wrap; column-gap: 1rem; margin-bottom: 0.7rem">
+  <div class="text-muted" style="flex: 0 0 11rem">Mar 2020 – Aug 2024</div>
+  <div style="flex: 1 1 18rem"><b>B.S. in IT Engineering</b> · Sookmyung Women's University, Seoul</div>
 </div>
 
 ### Skills
 
-<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
-  <div><b>ML & Vision</b></div>
-  <div>PyTorch, TensorFlow, SAM3, V-JEPA, Diffusion Models, YOLOv8, OpenCV, MediaPipe, scikit-learn</div>
+<div style="display: flex; flex-wrap: wrap; column-gap: 1rem; margin-bottom: 0.7rem">
+  <div style="flex: 0 0 11rem"><b>ML & Vision</b></div>
+  <div style="flex: 1 1 18rem">PyTorch, TensorFlow, SAM3, V-JEPA, Diffusion Models, YOLOv8, OpenCV, MediaPipe, scikit-learn</div>
 </div>
-<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
-  <div><b>Interpretability & Eval</b></div>
-  <div>Feature attribution, Sparse Autoencoders, Representation Learning, Hugging Face, LangChain</div>
+<div style="display: flex; flex-wrap: wrap; column-gap: 1rem; margin-bottom: 0.7rem">
+  <div style="flex: 0 0 11rem"><b>Interpretability & Eval</b></div>
+  <div style="flex: 1 1 18rem">Feature attribution, Sparse Autoencoders, Representation Learning, Hugging Face, LangChain</div>
 </div>
-<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
-  <div><b>Backend & Deployment</b></div>
-  <div>FastAPI, Flask, Spring Boot, Docker, AWS, GCP</div>
+<div style="display: flex; flex-wrap: wrap; column-gap: 1rem; margin-bottom: 0.7rem">
+  <div style="flex: 0 0 11rem"><b>Backend & Deployment</b></div>
+  <div style="flex: 1 1 18rem">FastAPI, Flask, Spring Boot, Docker, AWS, GCP</div>
 </div>
-<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
-  <div><b>Languages</b></div>
-  <div>Python, Java, C++, SQL</div>
+<div style="display: flex; flex-wrap: wrap; column-gap: 1rem; margin-bottom: 0.7rem">
+  <div style="flex: 0 0 11rem"><b>Languages</b></div>
+  <div style="flex: 1 1 18rem">Python, Java, C++, SQL</div>
 </div>
