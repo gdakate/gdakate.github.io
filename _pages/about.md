@@ -108,19 +108,19 @@ latest_posts:
 
 ### Skills
 
-<div class="row mb-2">
-  <div class="col-sm-3 "><b>ML & Vision</b></div>
+<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
+  <div><b>ML & Vision</b></div>
   <div>PyTorch, TensorFlow, SAM3, V-JEPA, Diffusion Models, YOLOv8, OpenCV, MediaPipe, scikit-learn</div>
 </div>
-<div class="row mb-2">
-  <div class="col-sm-3 "><b>Interpretability & Eval</b></div>
+<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
+  <div><b>Interpretability & Eval</b></div>
   <div>Feature attribution, Sparse Autoencoders, Representation Learning, Hugging Face, LangChain</div>
 </div>
-<div class="row mb-2">
-  <div class="col-sm-3 "><b>Backend & Deployment</b></div>
+<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
+  <div><b>Backend & Deployment</b></div>
   <div>FastAPI, Flask, Spring Boot, Docker, AWS, GCP</div>
 </div>
-<div class="row mb-2">
-  <div class="col-sm-3 "><b>Languages</b></div>
+<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
+  <div><b>Languages</b></div>
   <div>Python, Java, C++, SQL</div>
 </div>
