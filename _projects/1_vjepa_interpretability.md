@@ -22,7 +22,8 @@ The question: which body regions and time windows does a frozen video-foundation
 - **Predictors.** Trained lightweight MLP and self-attention classifiers on top of the frozen embeddings, keeping the backbone fixed.
 - **Gradient-free attribution.** Scored region–time cells with a learned agitation direction in embedding space, then tested each method by replacing its top-ranked cells with counterfactual (calm) features and measuring the logit drop.
 - **Rigor.** Compared against native attention, Integrated Gradients, and matched-random baselines under the same selection budget, with subject-disjoint splits and subject-level bootstrap confidence intervals.
-- **Sparse autoencoders.** Implemented Top-K SAEs and evaluated latent stability across seeds with activation retrieval, optical-flow grounding, and artifact controls.
+- **Latent space exploration.** Steered embeddings along candidate directions and retrieved the nearest real clips to see what each direction might mean. The predictor's score moved, but the retrieved clips did not tell me which behavior had changed.
+- **Sparse autoencoders.** To look at finer features, trained Top-K SAEs on temporal-difference embeddings, which subtract the recent past to focus on motion instead of each patient's appearance. Checked the features with multi-seed comparison, activation retrieval, optical flow, and artifact controls.
 
 ### Results
 
@@ -33,5 +34,6 @@ The question: which body regions and time windows does a frozen video-foundation
 
 ### Takeaways
 
-- SAE features were not stable enough across seeds to support semantic claims, so I pivoted to a simpler, testable attribution method instead of forcing the story.
+- Some SAE features looked meaningful until I opened the source clips and found that they tracked video artifacts, not patient behavior. A feature that passes a numerical check still has to be checked against the raw data.
+- Finding information inside a model does not show that the model uses it. That is why I moved from discovering features to replacing them and measuring how the prediction changed.
 - In clinical ML, the evaluation protocol (patient-disjoint folds, matched baselines, confidence intervals) matters as much as the model.

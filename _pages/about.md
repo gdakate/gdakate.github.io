@@ -31,6 +31,7 @@ latest_posts:
 I build computer vision systems on top of pretrained foundation models and check whether their outputs can be trusted.
 Most of my recent work is on clinical video: I take frozen video models like V-JEPA, attach lightweight predictors,
 and measure which regions and time windows actually drive each prediction.
+Next, I want to study what video and world models learn from general, public data, and how to tell when they are safe to trust in physical AI.
 I have shipped work across PyTorch research pipelines, real-time multi-agent LLM systems, and cloud-deployed CV apps.
 
 ### Highlights

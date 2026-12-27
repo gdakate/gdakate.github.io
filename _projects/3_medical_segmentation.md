@@ -25,9 +25,9 @@ In practice they depend on a small set of labeled support images, and papers rar
 
 - My reproduction reached **34.85% Dice**, compared with **24.45%** reported in prior work.
 - Support-image selection alone moved mean Dice from **36.8% to 73.5%**, nearly a 2× swing with the same model.
-- Visual-similarity heuristics did not reliably predict good supports; feature-level compatibility mattered more.
+- Visual-similarity heuristics did not reliably predict good supports, which suggests that support quality depends on feature-level compatibility with the target image.
 
 ### Takeaways
 
 - Headline numbers for few-shot methods can hide most of their variance. Reporting results across support sets should be standard.
-- Support selection should be treated as part of the method, chosen by feature compatibility rather than visual similarity.
+- Support selection should be treated as part of the method and reported with the results.
