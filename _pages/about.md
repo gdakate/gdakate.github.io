@@ -74,53 +74,53 @@ latest_posts:
 
 ### Experience
 
-<div class="row mb-2">
-  <div class="col-sm-3 text-muted">Feb 2026 – Present</div>
-  <div class="col-sm-9"><b>Graduate Student Researcher (M.S. Thesis)</b> · CV Lab, Stony Brook University<br><small>Evidence attribution for frozen V-JEPA 2.1</small></div>
+<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
+  <div class="text-muted">Feb 2026 – Present</div>
+  <div><b>Graduate Student Researcher (M.S. Thesis)</b> · CV Lab, Stony Brook University<br><small>Evidence attribution for frozen V-JEPA 2.1</small></div>
 </div>
-<div class="row mb-2">
-  <div class="col-sm-3 text-muted">May 2026 – Aug 2026</div>
-  <div class="col-sm-9"><b>Research Project Assistant</b> · Stony Brook Medicine (Neurosurgery)<br><small>ICU agitation predictor auditing · 0.94 AUROC</small></div>
+<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
+  <div class="text-muted">May 2026 – Aug 2026</div>
+  <div><b>Research Project Assistant</b> · Stony Brook Medicine (Neurosurgery)<br><small>ICU agitation predictor auditing · 0.94 AUROC</small></div>
 </div>
-<div class="row mb-2">
-  <div class="col-sm-3 text-muted">Sep 2026 – Present</div>
-  <div class="col-sm-9"><b>Teaching Assistant</b>, IAE 101 · <b>STEM Robotics Instructor</b> · Stony Brook University<br><small>Intro to Digital Intelligence; pre-college robotics</small></div>
+<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
+  <div class="text-muted">Sep 2026 – Present</div>
+  <div><b>Teaching Assistant</b>, IAE 101 · <b>STEM Robotics Instructor</b> · Stony Brook University<br><small>Intro to Digital Intelligence; pre-college robotics</small></div>
 </div>
-<div class="row mb-2">
-  <div class="col-sm-3 text-muted">Aug 2024 – Sep 2024</div>
-  <div class="col-sm-9"><b>Software Engineering Intern</b> · Mand.ro, Incheon<br><small>EMG visualization latency &lt; 1 s (Matplotlib → OpenCV)</small></div>
+<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
+  <div class="text-muted">Aug 2024 – Sep 2024</div>
+  <div><b>Software Engineering Intern</b> · Mand.ro, Incheon<br><small>EMG visualization latency &lt; 1 s (Matplotlib → OpenCV)</small></div>
 </div>
-<div class="row mb-2">
-  <div class="col-sm-3 text-muted">Feb 2024 – Aug 2024</div>
-  <div class="col-sm-9"><b>Backend Developer</b> · Snowrose Reorganization TF, Seoul<br><small>−30% query latency on Spring Boot APIs, 1,700+ requests/day</small></div>
+<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
+  <div class="text-muted">Feb 2024 – Aug 2024</div>
+  <div><b>Backend Developer</b> · Snowrose Reorganization TF, Seoul<br><small>−30% query latency on Spring Boot APIs, 1,700+ requests/day</small></div>
 </div>
 
 ### Education
 
-<div class="row mb-2">
-  <div class="col-sm-3 text-muted">2025 – May 2027</div>
-  <div class="col-sm-9"><b>M.S. in Data Science</b> · Stony Brook University<br><small>CV Lab (Prof. Zhaozheng Yin) · GPA 3.56 / 4.0</small></div>
+<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
+  <div class="text-muted">2025 – May 2027</div>
+  <div><b>M.S. in Data Science</b> · Stony Brook University<br><small>CV Lab (Prof. Zhaozheng Yin) · GPA 3.56 / 4.0</small></div>
 </div>
-<div class="row mb-2">
-  <div class="col-sm-3 text-muted">Mar 2020 – Aug 2024</div>
-  <div class="col-sm-9"><b>B.S. in IT Engineering</b> · Sookmyung Women's University, Seoul</div>
+<div style="display: grid; grid-template-columns: 11rem 1fr; gap: 0 1rem; margin-bottom: 0.6rem">
+  <div class="text-muted">Mar 2020 – Aug 2024</div>
+  <div><b>B.S. in IT Engineering</b> · Sookmyung Women's University, Seoul</div>
 </div>
 
 ### Skills
 
 <div class="row mb-2">
   <div class="col-sm-3 "><b>ML & Vision</b></div>
-  <div class="col-sm-9">PyTorch, TensorFlow, SAM3, V-JEPA, Diffusion Models, YOLOv8, OpenCV, MediaPipe, scikit-learn</div>
+  <div>PyTorch, TensorFlow, SAM3, V-JEPA, Diffusion Models, YOLOv8, OpenCV, MediaPipe, scikit-learn</div>
 </div>
 <div class="row mb-2">
   <div class="col-sm-3 "><b>Interpretability & Eval</b></div>
-  <div class="col-sm-9">Feature attribution, Sparse Autoencoders, Representation Learning, Hugging Face, LangChain</div>
+  <div>Feature attribution, Sparse Autoencoders, Representation Learning, Hugging Face, LangChain</div>
 </div>
 <div class="row mb-2">
   <div class="col-sm-3 "><b>Backend & Deployment</b></div>
-  <div class="col-sm-9">FastAPI, Flask, Spring Boot, Docker, AWS, GCP</div>
+  <div>FastAPI, Flask, Spring Boot, Docker, AWS, GCP</div>
 </div>
 <div class="row mb-2">
   <div class="col-sm-3 "><b>Languages</b></div>
-  <div class="col-sm-9">Python, Java, C++, SQL</div>
+  <div>Python, Java, C++, SQL</div>
 </div>
