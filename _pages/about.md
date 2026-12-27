@@ -31,37 +31,39 @@ latest_posts:
 - **Next:** what video and world models learn from public data, and when they are safe to trust in physical AI
 - **Looking for:** full-time ML Engineer, Computer Vision, and Research roles from **May 2027** &middot; [Resume (PDF)](/assets/pdf/Yongeun_Cho_Resume.pdf) &middot; [Email](mailto:gdakate1215@gmail.com)
 
+<div style="clear: both"></div>
+
 ### Highlights
 
 <div class="row">
   <div class="col-md-6 mb-3">
     <div class="card h-100"><div class="card-body">
-      <h3 class="h5 card-title mb-1">Clinical video interpretability</h3>
-      <p class="h4 mb-2"><b>0.94 AUROC</b> &middot; <b>+0.23 logit</b></p>
+      <p class="mb-1 text-muted"><b>Clinical video interpretability</b></p>
+      <p class="mb-2" style="font-size: 1.6rem; font-weight: 600; line-height: 1.2"><b>0.94 AUROC</b> &middot; <b>+0.23 logit</b></p>
       <p class="card-text mb-2">SAM3 + frozen V-JEPA 2.1 on 3,689 ICU clips (37 patients). Gradient-free attribution beats native attention at a 10% budget.</p>
       <a href="/projects/1_vjepa_interpretability/">Project →</a>
     </div></div>
   </div>
   <div class="col-md-6 mb-3">
     <div class="card h-100"><div class="card-body">
-      <h3 class="h5 card-title mb-1">Human–AI deception arena</h3>
-      <p class="h4 mb-2"><b>73%</b> vs. <b>40%</b></p>
+      <p class="mb-1 text-muted"><b>Human–AI deception arena</b></p>
+      <p class="mb-2" style="font-size: 1.6rem; font-weight: 600; line-height: 1.2"><b>73%</b> vs. <b>40%</b></p>
       <p class="card-text mb-2">Real-time game with humans and LLM agents (Claude, GPT-4o, Gemini, Llama). Humans spotted AI players far better than AI raters.</p>
       <a href="/projects/2_sandbox/">Project →</a> &middot; <a href="https://github.com/gdakate/The-Sandbox">Code</a>
     </div></div>
   </div>
   <div class="col-md-6 mb-3">
     <div class="card h-100"><div class="card-body">
-      <h3 class="h5 card-title mb-1">Few-shot medical segmentation</h3>
-      <p class="h4 mb-2"><b>34.85%</b> vs. 24.45% Dice</p>
+      <p class="mb-1 text-muted"><b>Few-shot medical segmentation</b></p>
+      <p class="mb-2" style="font-size: 1.6rem; font-weight: 600; line-height: 1.2"><b>34.85%</b> vs. 24.45% Dice</p>
       <p class="card-text mb-2">Reproduced SAM-based few-shot methods on Kvasir-SEG above the reported result. Support-image choice alone swings Dice from 36.8% to 73.5%.</p>
       <a href="/projects/3_medical_segmentation/">Project →</a>
     </div></div>
   </div>
   <div class="col-md-6 mb-3">
     <div class="card h-100"><div class="card-body">
-      <h3 class="h5 card-title mb-1">Diffusion face anonymization</h3>
-      <p class="h4 mb-2"><b>−53%</b> inference time</p>
+      <p class="mb-1 text-muted"><b>Diffusion face anonymization</b></p>
+      <p class="mb-2" style="font-size: 1.6rem; font-weight: 600; line-height: 1.2"><b>−53%</b> inference time</p>
       <p class="card-text mb-2">18.6 s → 8.7 s per image, evaluated with Re-ID and FID. 2nd Prize, Google ML Bootcamp 2025.</p>
       <a href="/projects/4_fawn/">Project →</a>
     </div></div>
@@ -72,26 +74,53 @@ latest_posts:
 
 ### Experience
 
-| Role                                                           | Where                               | When                | Key result                                          |
-| -------------------------------------------------------------- | ----------------------------------- | ------------------- | --------------------------------------------------- |
-| **Graduate Student Researcher** (M.S. Thesis)                  | CV Lab, Stony Brook University      | Feb 2026 – Present  | Evidence attribution for frozen V-JEPA 2.1          |
-| **Research Project Assistant**                                 | Stony Brook Medicine (Neurosurgery) | May 2026 – Aug 2026 | ICU agitation predictor auditing                    |
-| **Teaching Assistant**, IAE 101 · **STEM Robotics Instructor** | Stony Brook University              | Sep 2026 – Present  | Intro to Digital Intelligence; pre-college robotics |
-| **Software Engineering Intern**                                | Mand.ro, Incheon                    | Aug 2024 – Sep 2024 | EMG visualization latency < 1 s                     |
-| **Backend Developer**                                          | Snowrose Reorganization TF, Seoul   | Feb 2024 – Aug 2024 | −30% query latency, 1,700+ requests/day             |
+<div class="row mb-2">
+  <div class="col-sm-3 text-muted">Feb 2026 – Present</div>
+  <div class="col-sm-9"><b>Graduate Student Researcher (M.S. Thesis)</b> · CV Lab, Stony Brook University<br><small>Evidence attribution for frozen V-JEPA 2.1</small></div>
+</div>
+<div class="row mb-2">
+  <div class="col-sm-3 text-muted">May 2026 – Aug 2026</div>
+  <div class="col-sm-9"><b>Research Project Assistant</b> · Stony Brook Medicine (Neurosurgery)<br><small>ICU agitation predictor auditing · 0.94 AUROC</small></div>
+</div>
+<div class="row mb-2">
+  <div class="col-sm-3 text-muted">Sep 2026 – Present</div>
+  <div class="col-sm-9"><b>Teaching Assistant</b>, IAE 101 · <b>STEM Robotics Instructor</b> · Stony Brook University<br><small>Intro to Digital Intelligence; pre-college robotics</small></div>
+</div>
+<div class="row mb-2">
+  <div class="col-sm-3 text-muted">Aug 2024 – Sep 2024</div>
+  <div class="col-sm-9"><b>Software Engineering Intern</b> · Mand.ro, Incheon<br><small>EMG visualization latency &lt; 1 s (Matplotlib → OpenCV)</small></div>
+</div>
+<div class="row mb-2">
+  <div class="col-sm-3 text-muted">Feb 2024 – Aug 2024</div>
+  <div class="col-sm-9"><b>Backend Developer</b> · Snowrose Reorganization TF, Seoul<br><small>−30% query latency on Spring Boot APIs, 1,700+ requests/day</small></div>
+</div>
 
 ### Education
 
-| Degree                     | School                                                           | When                   |
-| -------------------------- | ---------------------------------------------------------------- | ---------------------- |
-| **M.S. in Data Science**   | Stony Brook University · CV Lab (Prof. Zhaozheng Yin) · GPA 3.56 | 2025 – May 2027 (exp.) |
-| **B.S. in IT Engineering** | Sookmyung Women's University, Seoul                              | Mar 2020 – Aug 2024    |
+<div class="row mb-2">
+  <div class="col-sm-3 text-muted">2025 – May 2027</div>
+  <div class="col-sm-9"><b>M.S. in Data Science</b> · Stony Brook University<br><small>CV Lab (Prof. Zhaozheng Yin) · GPA 3.56 / 4.0</small></div>
+</div>
+<div class="row mb-2">
+  <div class="col-sm-3 text-muted">Mar 2020 – Aug 2024</div>
+  <div class="col-sm-9"><b>B.S. in IT Engineering</b> · Sookmyung Women's University, Seoul</div>
+</div>
 
 ### Skills
 
-| Area                        | Tools                                                                                        |
-| --------------------------- | -------------------------------------------------------------------------------------------- |
-| **ML & Vision**             | PyTorch, TensorFlow, SAM3, V-JEPA, Diffusion Models, YOLOv8, OpenCV, MediaPipe, scikit-learn |
-| **Interpretability & Eval** | Feature attribution, Sparse Autoencoders, Representation Learning, Hugging Face, LangChain   |
-| **Backend & Deployment**    | FastAPI, Flask, Spring Boot, Docker, AWS, GCP                                                |
-| **Languages**               | Python, Java, C++, SQL                                                                       |
+<div class="row mb-2">
+  <div class="col-sm-3 "><b>ML & Vision</b></div>
+  <div class="col-sm-9">PyTorch, TensorFlow, SAM3, V-JEPA, Diffusion Models, YOLOv8, OpenCV, MediaPipe, scikit-learn</div>
+</div>
+<div class="row mb-2">
+  <div class="col-sm-3 "><b>Interpretability & Eval</b></div>
+  <div class="col-sm-9">Feature attribution, Sparse Autoencoders, Representation Learning, Hugging Face, LangChain</div>
+</div>
+<div class="row mb-2">
+  <div class="col-sm-3 "><b>Backend & Deployment</b></div>
+  <div class="col-sm-9">FastAPI, Flask, Spring Boot, Docker, AWS, GCP</div>
+</div>
+<div class="row mb-2">
+  <div class="col-sm-3 "><b>Languages</b></div>
+  <div class="col-sm-9">Python, Java, C++, SQL</div>
+</div>
