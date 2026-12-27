@@ -1,39 +1,44 @@
 ---
 layout: page
 title: Video Foundation Model Interpretability
-description: Gradient-free counterfactual auditing of a frozen V-JEPA predictor on 3,689 ICU video clips (+0.23 logit over native attention)
+description: 0.94 AUROC · +0.23 logit over native attention · 3,689 ICU video clips
 importance: 1
 category: research
 ---
 
-**Research Project Assistant · Stony Brook Medicine (Neurosurgery) · May 2026 – Aug 2026**
-
-`V-JEPA 2.1` · `SAM3` · `PyTorch` · `Counterfactual Attribution` · `Sparse Autoencoders` · `Optical Flow`
+> **TL;DR** — An auditing pipeline that shows which face regions and moments drive a frozen V-JEPA agitation predictor on ICU video.
+>
+> **Role:** Research Project Assistant, Stony Brook Medicine (Neurosurgery) · **When:** May 2026 – Aug 2026<br>
+> **Key results:** 0.94 AUROC (subject-disjoint) · +0.23 logit over native attention at a 10% budget<br>
+> **Stack:** V-JEPA 2.1 · SAM3 · PyTorch · Counterfactual attribution · Sparse autoencoders · Optical flow<br>
+> **Code:** not public (patient data)
 
 ### Problem
 
-ICU teams want early warning of patient agitation from bedside video, but a prediction is only useful if clinicians can see _why_ it fired.
-Patients are heavily occluded by tubes, masks, and bedding, so landmark-based features (MediaPipe face/pose) were unreliable.
-The question: which body regions and time windows does a frozen video-foundation-model predictor actually depend on, and can that evidence be measured reliably?
+- A prediction is only useful to clinicians if they can see **why** the alert fired.
+- Tubes, masks, and bedding hide patients, so MediaPipe face/pose landmarks were unreliable.
+- **Question:** which regions and time windows does a frozen video-model predictor actually depend on?
 
-### Approach
+### What I did
 
-- **Region-level representations.** Used SAM3 to crop eye-, face-, and patient-level regions, then extracted frozen V-JEPA 2.1 embeddings for each region from 3,689 twenty-second clips across 37 patients.
-- **Predictors.** Trained lightweight MLP and self-attention classifiers on top of the frozen embeddings, keeping the backbone fixed.
-- **Gradient-free attribution.** Scored region–time cells with a learned agitation direction in embedding space, then tested each method by replacing its top-ranked cells with counterfactual (calm) features and measuring the logit drop.
-- **Rigor.** Compared against native attention, Integrated Gradients, and matched-random baselines under the same selection budget, with subject-disjoint splits and subject-level bootstrap confidence intervals.
-- **Latent space exploration.** Steered embeddings along candidate directions and retrieved the nearest real clips to see what each direction might mean. The predictor's score moved, but the retrieved clips did not tell me which behavior had changed.
-- **Sparse autoencoders.** To look at finer features, trained Top-K SAEs on temporal-difference embeddings, which subtract the recent past to focus on motion instead of each patient's appearance. Checked the features with multi-seed comparison, activation retrieval, optical flow, and artifact controls.
+- **Region crops:** SAM3 eye / face / patient crops → frozen V-JEPA 2.1 embeddings for 3,689 twenty-second clips (37 patients).
+- **Light predictors:** MLP and self-attention heads; backbone kept frozen.
+- **Gradient-free attribution:** ranked region–time cells by an agitation direction, swapped the top cells for calm features, and measured the logit drop.
+- **Fair comparison:** vs. native attention, Integrated Gradients, and matched random; same budget, subject-disjoint folds, bootstrap CIs.
+- **Latent exploration:** steering + nearest-clip retrieval. The score moved, but the clips did not show which behavior changed.
+- **Sparse autoencoders:** Top-K SAEs on temporal-difference embeddings (motion, not appearance), checked with multi-seed, retrieval, optical-flow, and artifact controls.
 
 ### Results
 
-- The self-attention predictor on frozen V-JEPA 2.1 embeddings reached **0.94 AUROC** on subject-disjoint folds.
-- At a 10% evidence budget, counterfactual direction-based evidence reduced the predictor's logit **0.23 more than native attention**, with a 95% CI that excluded zero.
-- Compared with Integrated Gradients, it was statistically comparable on one predictor and slightly behind on the other. Its advantage is that it needs no gradients, so it can be reused across predictors.
-- Raw attention gave good predictions but pointed to different locations across seeds and heads, which is why it made a weak explanation.
+| Comparison                                    | Result                                                                        |
+| --------------------------------------------- | ----------------------------------------------------------------------------- |
+| Self-attention predictor on frozen V-JEPA 2.1 | **0.94 AUROC** (subject-disjoint folds)                                       |
+| Direction vs. native attention (10% budget)   | **+0.23 logit**, 95% CI excludes zero                                         |
+| Direction vs. Integrated Gradients            | Comparable on one predictor, slightly behind on the other; needs no gradients |
+| Native attention                              | Good predictions, but points to different places across seeds and heads       |
 
-### Takeaways
+### What I learned
 
-- Some SAE features looked meaningful until I opened the source clips and found that they tracked video artifacts, not patient behavior. A feature that passes a numerical check still has to be checked against the raw data.
-- Finding information inside a model does not show that the model uses it. That is why I moved from discovering features to replacing them and measuring how the prediction changed.
-- In clinical ML, the evaluation protocol (patient-disjoint folds, matched baselines, confidence intervals) matters as much as the model.
+- Some SAE features tracked **video artifacts**, not behavior. A feature that passes a numeric check still has to be checked against the raw clips.
+- Finding information in a model does not show the model **uses** it, so I moved from discovering features to replacing them.
+- In clinical ML, the evaluation protocol matters as much as the model.

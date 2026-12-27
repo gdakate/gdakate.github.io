@@ -25,44 +25,73 @@ latest_posts:
   enabled: false
 ---
 
-**Open to full-time ML Engineer, Computer Vision, and Research roles starting May 2027.**
-[Resume (PDF)](/assets/pdf/Yongeun_Cho_Resume.pdf) &middot; [gdakate1215@gmail.com](mailto:gdakate1215@gmail.com)
+**I build computer vision systems on frozen foundation models and test whether their predictions can be trusted.**
 
-I build computer vision systems on top of pretrained foundation models and check whether their outputs can be trusted.
-Most of my recent work is on clinical video: I take frozen video models like V-JEPA, attach lightweight predictors,
-and measure which regions and time windows actually drive each prediction.
-Next, I want to study what video and world models learn from general, public data, and how to tell when they are safe to trust in physical AI.
-I have shipped work across PyTorch research pipelines, real-time multi-agent LLM systems, and cloud-deployed CV apps.
+- **Now:** interpretability for video models on clinical ICU video (V-JEPA 2.1, SAM3)
+- **Next:** what video and world models learn from public data, and when they are safe to trust in physical AI
+- **Looking for:** full-time ML Engineer, Computer Vision, and Research roles from **May 2027** &middot; [Resume (PDF)](/assets/pdf/Yongeun_Cho_Resume.pdf) &middot; [Email](mailto:gdakate1215@gmail.com)
 
 ### Highlights
 
-- **Clinical video interpretability.** Built a SAM3 + frozen V-JEPA 2.1 pipeline over 3,689 ICU clips (37 patients), reaching **0.94 AUROC**. My gradient-free attribution method beat native attention by **+0.23 logit** at a 10% budget. [→ project](/projects/1_vjepa_interpretability/)
-- **Human–AI deception arena.** Real-time multiplayer game where humans and LLM agents (Claude, GPT-4o, Gemini, Llama) play anonymously. In a pilot, humans detected AI players **73%** of the time vs. **40%** for AI raters. [→ project](/projects/2_sandbox/) &middot; [code](https://github.com/gdakate/The-Sandbox)
-- **Foundation-model segmentation.** Reproduced few-shot SAM-based segmentation on Kvasir-SEG (**34.85% Dice** vs. 24.45% reported) and showed that support-image choice alone swings mean Dice from 36.8% to 73.5%. [→ project](/projects/3_medical_segmentation/)
-- **Diffusion face anonymization.** Cut inference time by **53%** (18.6 s → 8.7 s); **2nd Prize**, Google ML Bootcamp 2025. [→ project](/projects/4_fawn/)
+<div class="row">
+  <div class="col-md-6 mb-3">
+    <div class="card h-100"><div class="card-body">
+      <h3 class="h5 card-title mb-1">Clinical video interpretability</h3>
+      <p class="h4 mb-2"><b>0.94 AUROC</b> &middot; <b>+0.23 logit</b></p>
+      <p class="card-text mb-2">SAM3 + frozen V-JEPA 2.1 on 3,689 ICU clips (37 patients). Gradient-free attribution beats native attention at a 10% budget.</p>
+      <a href="/projects/1_vjepa_interpretability/">Project →</a>
+    </div></div>
+  </div>
+  <div class="col-md-6 mb-3">
+    <div class="card h-100"><div class="card-body">
+      <h3 class="h5 card-title mb-1">Human–AI deception arena</h3>
+      <p class="h4 mb-2"><b>73%</b> vs. <b>40%</b></p>
+      <p class="card-text mb-2">Real-time game with humans and LLM agents (Claude, GPT-4o, Gemini, Llama). Humans spotted AI players far better than AI raters.</p>
+      <a href="/projects/2_sandbox/">Project →</a> &middot; <a href="https://github.com/gdakate/The-Sandbox">Code</a>
+    </div></div>
+  </div>
+  <div class="col-md-6 mb-3">
+    <div class="card h-100"><div class="card-body">
+      <h3 class="h5 card-title mb-1">Few-shot medical segmentation</h3>
+      <p class="h4 mb-2"><b>34.85%</b> vs. 24.45% Dice</p>
+      <p class="card-text mb-2">Reproduced SAM-based few-shot methods on Kvasir-SEG above the reported result. Support-image choice alone swings Dice from 36.8% to 73.5%.</p>
+      <a href="/projects/3_medical_segmentation/">Project →</a>
+    </div></div>
+  </div>
+  <div class="col-md-6 mb-3">
+    <div class="card h-100"><div class="card-body">
+      <h3 class="h5 card-title mb-1">Diffusion face anonymization</h3>
+      <p class="h4 mb-2"><b>−53%</b> inference time</p>
+      <p class="card-text mb-2">18.6 s → 8.7 s per image, evaluated with Re-ID and FID. 2nd Prize, Google ML Bootcamp 2025.</p>
+      <a href="/projects/4_fawn/">Project →</a>
+    </div></div>
+  </div>
+</div>
 
-[See all projects →](/projects/)
+[All projects →](/projects/)
 
 ### Experience
 
-- **Graduate Student Researcher (M.S. Thesis)**, Computer Vision Lab, Stony Brook University &middot; _Feb 2026 – Present_<br>
-  Extending the ICU work as my M.S. thesis: which spatial and temporal evidence drives predictions from frozen V-JEPA 2.1 representations.
-- **Research Project Assistant**, Stony Brook Medicine (Neurosurgery) &middot; _May 2026 – Aug 2026_<br>
-  Interpretability and counterfactual auditing for a frozen ICU agitation predictor built on V-JEPA representations.
-- **Backend Developer**, Snowrose Reorganization Task Force Team, Seoul &middot; _Feb 2024 – Aug 2024_<br>
-  Cut query latency by 30% for Spring Boot APIs serving 1,700+ daily requests through database indexing.
-- **Software Engineering Intern**, Mand.ro, Incheon &middot; _Aug 2024 – Sep 2024_<br>
-  Cut real-time EMG visualization latency for prosthetic control to under 1 s (Matplotlib → OpenCV).
-- **Teaching Assistant**, IAE 101 (Intro to Digital Intelligence) and **Pre-College STEM Robotics Instructor**, Stony Brook University &middot; _Sep 2026 – Present_
+| Role                                                           | Where                               | When                | Key result                                          |
+| -------------------------------------------------------------- | ----------------------------------- | ------------------- | --------------------------------------------------- |
+| **Graduate Student Researcher** (M.S. Thesis)                  | CV Lab, Stony Brook University      | Feb 2026 – Present  | Evidence attribution for frozen V-JEPA 2.1          |
+| **Research Project Assistant**                                 | Stony Brook Medicine (Neurosurgery) | May 2026 – Aug 2026 | ICU agitation predictor auditing                    |
+| **Teaching Assistant**, IAE 101 · **STEM Robotics Instructor** | Stony Brook University              | Sep 2026 – Present  | Intro to Digital Intelligence; pre-college robotics |
+| **Software Engineering Intern**                                | Mand.ro, Incheon                    | Aug 2024 – Sep 2024 | EMG visualization latency < 1 s                     |
+| **Backend Developer**                                          | Snowrose Reorganization TF, Seoul   | Feb 2024 – Aug 2024 | −30% query latency, 1,700+ requests/day             |
 
 ### Education
 
-- **M.S. in Data Science, Stony Brook University** &middot; _2025 – May 2027 (expected)_<br>
-  Computer Vision Lab, Advisor: Prof. Zhaozheng Yin &middot; GPA 3.56 / 4.0
-- **B.S. in IT Engineering, Sookmyung Women's University**, Seoul &middot; _Mar 2020 – Aug 2024_
+| Degree                     | School                                                           | When                   |
+| -------------------------- | ---------------------------------------------------------------- | ---------------------- |
+| **M.S. in Data Science**   | Stony Brook University · CV Lab (Prof. Zhaozheng Yin) · GPA 3.56 | 2025 – May 2027 (exp.) |
+| **B.S. in IT Engineering** | Sookmyung Women's University, Seoul                              | Mar 2020 – Aug 2024    |
 
 ### Skills
 
-**ML & Vision:** PyTorch, TensorFlow, SAM3, V-JEPA, Diffusion Models, YOLOv8, OpenCV, MediaPipe, scikit-learn<br>
-**Interpretability & Evaluation:** Feature attribution, Sparse Autoencoders, Representation Learning, Hugging Face, LangChain<br>
-**Backend & Deployment:** FastAPI, Flask, Spring Boot, Docker, AWS, GCP &middot; **Languages:** Python, Java, C++, SQL
+| Area                        | Tools                                                                                        |
+| --------------------------- | -------------------------------------------------------------------------------------------- |
+| **ML & Vision**             | PyTorch, TensorFlow, SAM3, V-JEPA, Diffusion Models, YOLOv8, OpenCV, MediaPipe, scikit-learn |
+| **Interpretability & Eval** | Feature attribution, Sparse Autoencoders, Representation Learning, Hugging Face, LangChain   |
+| **Backend & Deployment**    | FastAPI, Flask, Spring Boot, Docker, AWS, GCP                                                |
+| **Languages**               | Python, Java, C++, SQL                                                                       |

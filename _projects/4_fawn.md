@@ -1,20 +1,18 @@
 ---
 layout: page
 title: "FAWN — Face Anonymization with Neural Networks"
-description: Diffusion-based face anonymization with 53% inference speedup and privacy–utility evaluation
+description: 53% faster diffusion inference · 2nd Prize, Google ML Bootcamp 2025
 importance: 4
 category: project
 ---
 
-**Mar 2025**
+> **TL;DR** — Diffusion-based face anonymization, made faster and evaluated on the privacy–utility tradeoff.
+>
+> **When:** Mar 2025 · **Award:** 2nd Prize, 2025 KSTA/NIPA Google ML Bootcamp<br>
+> **Key result:** inference 18.6 s → 8.7 s per image (**−53%**)<br>
+> **Stack:** Diffusion Models · PyTorch · Re-ID · FID
 
-Diffusion-based face anonymization project studying privacy–utility tradeoffs.
+### What I did
 
-**Highlights**
-
-- Reduced inference time by **53%**, from 18.6 s to 8.7 s per image.
-- Identity-exclusion logic and inference hyperparameter optimization.
-- Evaluated with Re-ID, FID, and attribute-preservation metrics.
-- **2nd Prize**, 2025 KSTA/NIPA Google ML Bootcamp.
-
-`Diffusion Models` · `Privacy` · `Computer Vision` · `PyTorch` · `Evaluation`
+- **Speed:** identity-exclusion logic + inference hyperparameter tuning.
+- **Evaluation:** Re-ID, FID, and attribute-preservation metrics to measure privacy vs. utility.

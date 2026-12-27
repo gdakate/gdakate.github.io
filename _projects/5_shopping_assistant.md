@@ -1,22 +1,19 @@
 ---
 layout: page
 title: Real-time Grocery Shopping Assistant for the Visually Impaired
-description: Assistive shopping system combining YOLOv8 detection, MediaPipe hand tracking, and a GCP-hosted inference backend
+description: YOLOv8 + MediaPipe + GCP backend · Gold Award, Sookmyung IT Project Competition
 importance: 5
 category: project
 ---
 
-**Mar 2024 – May 2024**
+> **TL;DR** — A mobile app that tells visually impaired shoppers which product they are holding.
+>
+> **Role:** Team Leader, Backend and ML Developer · **When:** Mar 2024 – May 2024<br>
+> **Recognition:** Gold Award, Sookmyung IT Project Competition · Published at the 2024 Korean Entertainment Media Society Fall Conference<br>
+> **Stack:** YOLOv8 · MediaPipe · Flask · GCP · Flutter
 
-**Team Leader, Backend and ML Developer**
+### What I did
 
-Assistive shopping application that tells visually impaired users which product they are holding.
-
-**Highlights**
-
-- Fine-tuned a **YOLOv8** detector on grocery product images using transfer learning from a pretrained model.
-- Combined it with **MediaPipe** hand tracking, using bounding-box overlap between the hand and detected products to identify the product in the user's hand.
-- Built a **Flask inference backend deployed on GCP** that connected real-time recognition to a Flutter mobile app with audio feedback.
-- **Gold Award**, Sookmyung IT Project Competition. Published at the 2024 Korean Entertainment Media Society Fall Conference.
-
-`YOLOv8` · `MediaPipe` · `Flask` · `GCP` · `Flutter` · `Assistive AI`
+- **Detection:** fine-tuned **YOLOv8** on grocery product images (transfer learning).
+- **Hand-in-product logic:** **MediaPipe** hand tracking + box overlap to find the product in the user's hand.
+- **Backend:** **Flask** inference server on **GCP**, connected to a Flutter app with audio feedback.

@@ -1,33 +1,37 @@
 ---
 layout: page
 title: Medical Image Segmentation with Vision Foundation Models
-description: Reproduced few-shot SAM-based segmentation on Kvasir-SEG (34.85% Dice vs. 24.45% reported); support-image choice alone swings Dice from 37% to 74%
+description: 34.85% Dice vs. 24.45% reported · support-image choice alone swings Dice 2×
 importance: 3
 category: research
 ---
 
-**Student Researcher · Computer Vision Lab, Stony Brook University · Feb 2026 – May 2026**
-
-`SAM` · `Few-shot Segmentation` · `Medical Imaging` · `PyTorch` · `Model Evaluation`
+> **TL;DR** — Reproduced few-shot SAM-based segmentation on Kvasir-SEG and showed that the choice of support images matters as much as the method.
+>
+> **Role:** Student Researcher, Computer Vision Lab, Stony Brook University · **When:** Feb 2026 – May 2026<br>
+> **Key results:** 34.85% Dice vs. 24.45% reported · Dice 36.8% → 73.5% from support choice alone<br>
+> **Stack:** SAM · Few-shot segmentation · PyTorch · Model evaluation
 
 ### Problem
 
-Few-shot, SAM-based segmentation methods promise usable medical masks with almost no annotation.
-In practice they depend on a small set of labeled support images, and papers rarely report how much the choice of those images matters.
+- Few-shot SAM methods promise medical masks with almost no labels.
+- They depend on a few labeled **support images**, and papers rarely report how much that choice matters.
 
-### Approach
+### What I did
 
-- Reproduced **EviPrompt** and **ProtoSAM** on the Kvasir-SEG polyp segmentation benchmark.
-- Ran controlled experiments that held everything fixed except which support images were used.
-- Tested whether simple visual-similarity statistics between support and query images could predict which supports would work well.
+- Reproduced **EviPrompt** and **ProtoSAM** on the Kvasir-SEG polyp benchmark.
+- Ran controlled experiments that changed **only** the support images.
+- Tested whether visual-similarity statistics could predict which supports work well.
 
 ### Results
 
-- My reproduction reached **34.85% Dice**, compared with **24.45%** reported in prior work.
-- Support-image selection alone moved mean Dice from **36.8% to 73.5%**, nearly a 2× swing with the same model.
-- Visual-similarity heuristics did not reliably predict good supports, which suggests that support quality depends on feature-level compatibility with the target image.
+| Experiment                         | Result                                  |
+| ---------------------------------- | --------------------------------------- |
+| My reproduction vs. reported       | **34.85%** vs. 24.45% Dice              |
+| Same model, different support sets | **36.8% → 73.5%** mean Dice (~2× swing) |
+| Visual-similarity heuristics       | Did not reliably predict good supports  |
 
-### Takeaways
+### What I learned
 
-- Headline numbers for few-shot methods can hide most of their variance. Reporting results across support sets should be standard.
-- Support selection should be treated as part of the method and reported with the results.
+- Headline few-shot numbers can hide most of the variance; results across support sets should be reported.
+- Support selection is part of the method and should be reported with it.

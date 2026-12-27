@@ -1,20 +1,18 @@
 ---
 layout: page
 title: Drug Interaction and Adverse Event Prevention Application
-description: Medication safety app with dosage tracking, drug-interaction checks, and health-risk alerts
+description: Spring Boot + GCP drug-interaction checks · Bronze Award
 importance: 6
 category: project
 ---
 
-**Sep 2023 – Mar 2024**
+> **TL;DR** — A medication safety app with dosage tracking, drug-interaction checks, and health-risk alerts.
+>
+> **When:** Sep 2023 – Mar 2024<br>
+> **Recognition:** Bronze Award, 2024 Korea Digital Content Society Summer Conference<br>
+> **Stack:** Spring Boot · Java · REST API · GCP · Public health API
 
-Medication management and safety application providing dosage tracking, drug-interaction checks, and health-risk alerts.
+### What I did
 
-**Highlights**
-
-- Public healthcare API integration for drug and interaction data.
-- Spring Boot backend with REST API and database design.
-- Backend deployed on GCP for real-time drug interaction checks.
-- Presented at the 2024 Korea Digital Content Society Summer Conference and won the **Bronze Award**.
-
-`Spring Boot` · `GCP` · `REST API` · `Java` · `Public Health API`
+- **Data:** integrated a public healthcare API for drug and interaction data.
+- **Backend:** Spring Boot REST API and database design, deployed on GCP for real-time checks.

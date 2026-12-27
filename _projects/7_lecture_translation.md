@@ -1,19 +1,18 @@
 ---
 layout: page
 title: Lecture Translation Service for the Visually Impaired
-description: Assistive service converting lecture material to accessible audio for visually impaired students
+description: Spring Boot + OAuth2 backend · Google Solution Challenge Global Top 100
 importance: 7
 category: project
 ---
 
-**Jan 2023 – May 2023**
+> **TL;DR** — A service that turns lecture material into accessible audio for visually impaired students.
+>
+> **When:** Jan 2023 – May 2023<br>
+> **Recognition:** Google Solution Challenge **Global Top 100**<br>
+> **Stack:** Spring Boot · Java · REST API · OAuth2 / JWT
 
-Assistive service converting lecture material into accessible audio content for visually impaired students.
+### What I did
 
-**Highlights**
-
-- Spring Boot backend with REST API and database design.
-- OAuth2 / JWT authentication.
-- Google Solution Challenge **Global Top 100** recognition.
-
-`Spring Boot` · `OAuth2` · `Assistive Technology` · `Java` · `REST API`
+- **Backend:** Spring Boot REST API and database design.
+- **Auth:** OAuth2 / JWT authentication.
